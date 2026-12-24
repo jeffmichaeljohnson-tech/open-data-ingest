@@ -10,7 +10,8 @@
     "!**/*.test.ts"
   ],
   "reporters": [
-    "clear-text"
+    "clear-text",
+    "json"
   ],
   "concurrency": 4,
   "coverageAnalysis": "off",
